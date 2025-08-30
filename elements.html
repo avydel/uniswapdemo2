@@ -1,0 +1,24 @@
+<!-- Token selector component -->
+<div class="token-selector">
+  <label for="main-token">Main Token:</label>
+  <select id="main-token">
+    <option value="0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2">WETH (default)</option>
+    <!-- Add more default tokens here -->
+  </select>
+</div>
+
+<div class="token-selector">
+  <label for="user-token">Select User Token to Pair:</label>
+  <input type="text" id="user-token" placeholder="Enter token contract address" />
+</div>
+
+<!-- Wallet connect button -->
+<button id="connect-wallet">Connect Wallet</button>
+
+<!-- Provide liquidity section -->
+<div class="liquidity-section">
+  <h3>Provide Liquidity</h3>
+  <input type="number" id="amount-main-token" placeholder="Amount of main token" />
+  <input type="number" id="amount-user-token" placeholder="Amount of user token" />
+  <button id="provide-liquidity">Add Liquidity</button>
+</div>
